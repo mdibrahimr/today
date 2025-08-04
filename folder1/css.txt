@@ -1,0 +1,33 @@
+/* General box with green border and aqua background */
+.box-green-aqua {
+    border: 3px solid green;
+    background-color: aqua;
+    color: red; /* Fixed typo from 'colour' to 'color' */
+}
+
+/* Purple border box with fixed dimensions */
+.box-plum {
+    border: 3px solid plum;
+    height: 200px;
+    width: 200px;
+    background-color: aquamarine;
+    color: blue;
+}
+
+/* Custom span with violet border and almond background */
+.styled-span {
+    border: 4px solid violet; /* Fixed typo: '4pxsolid' → '4px solid' */
+    background-color: blanchedalmond;
+}
+
+/* Grey border container */
+.box-grey {
+    border: 3px solid grey;
+    background-color: lightblue;
+}
+
+/* Styled paragraph */
+.highlight-paragraph {
+    background-color: salmon;
+    color: chartreuse;
+}
